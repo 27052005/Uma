@@ -8,7 +8,7 @@
 ## Skills
 - HTML, CSS, JavaScript
 - Bootstrap, jQuery
-- PHP, MySQL  
+- PHP, MySQL, React  
 - Wordpress
   
 ## Projects
